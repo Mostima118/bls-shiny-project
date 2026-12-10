@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+__MACOSX/
+.Renviron
+renv/library/
+renv/staging/
+renv/cache/
